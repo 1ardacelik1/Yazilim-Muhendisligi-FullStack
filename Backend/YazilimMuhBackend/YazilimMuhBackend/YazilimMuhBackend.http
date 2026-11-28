@@ -1,0 +1,6 @@
+@YazilimMuhBackend_HostAddress = http://localhost:5119
+
+GET {{YazilimMuhBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
